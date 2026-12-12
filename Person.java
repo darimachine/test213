@@ -3,6 +3,6 @@ class Person {
     int age;
     double height;
 
-    void work();
+    void eat();
 }
 
